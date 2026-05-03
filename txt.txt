@@ -1,0 +1,54 @@
+$stmt->setFetchMode(PDO::FETCH_CLASS, 'User');
+Cette ligne permet de récupérer chaque ligne de résultat sous forme d’objet de la classe User.
+
+jour 1 :
+
+120 place 80 galsin 40 team 
+
+qa3a d ntick => demande 
+roll apps pouse cafee  => confermation 4 jour 
+vido presentation =>  hafsa et youssra 
+
+
+jour 2 :
+
+web dev=> kayen   ai=> kayen     cyner cecurity=> kayen  cloud=> anuller  
+digitale info graphie freelence=> fakhrdin
+prompting => fouad 
+marketing => yassir 
+ forum =>  tecktra   =>  
+ demande teckno parck  => soqlabi 
+
+
+
+ jour 3 
+ boukmakh 
+ speackers lma roll apps 
+
+ 3 speackers 
+
+ quiez   => certificate 
+
+ jour 4 :
+
+
+ competition 
+
+ cyber Anuller 
+
+ web dev kayen 
+ info graphie kayen
+ jawa2iz 
+
+ jour 5 :
+
+ certificate   
+
+ 1 speacker   qui parle sur 
+
+ mechrafi 
+
+
+
+
+
